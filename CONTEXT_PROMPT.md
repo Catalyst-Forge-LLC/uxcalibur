@@ -1,5 +1,7 @@
 # UXcalibur project context
 
+Latest method maintenance, 2026-11-22: the skill now includes an opportunity sweep for useful decision context, exact destinations/return paths, repeated work, and cross-surface semantics. Source and the managed personal Codex installation are verified identical; package version remains 0.1.10 and changed contents are unpublished. See `appledger/records/session/session-continuity-opportunity-review-20261122.md` for validation and release-target details. No phase transition or site/runtime change was made. Earlier version/release notes below are historical.
+
 The FilePress site is `site/`. FilePress lists it as uxcalibur. Cloudflare Pages project `uxcalibur-dev` and branch `main` stay the deploy target. `site/scripts/check-content.mjs` must require the same exact `getfilepress` version as `site/package.json`.
 
 Executable repair, 2026-10-14: the registry’s 0.1.1 is the wrong root development package (184 files, no bin). The corrected candidate is **0.1.2**. Root `package.json` now owns the public manifest/version, `prepack` builds `dist/bin/uxcalibur.js` and the skill, and the root README is shared by GitHub/npm. The obsolete generated release manifest is removed. LocalHelm uses its existing root enrollment; verify read-only status and Publish plan after commit. See `docs/RELEASE_0.1.2.md` and `docs/RELEASING.md`. No publication, registry deprecation, push, deployment, installed-skill update, or phase transition is part of this repair. Historical notes below describe earlier states.

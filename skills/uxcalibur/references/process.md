@@ -46,6 +46,19 @@ Review visual craft as substantive UX. Inspect representative screens for compet
 
 Explain friction through user consequences: waiting, scrolling, decoding, remembering, repeating, finding controls, reconstructing context, or checking whether something happened.
 
+### Look for latent usefulness, not only defects
+
+For a mature product or a follow-up pass, trace a representative unit of work from discovery through action and return. Inspect what would help the person choose the next step, which useful information already exists, and where they must reconstruct it. A month total with a date drilldown, a failed job with its specific remedy, or a review item with its source are examples of the pattern, not mandatory features.
+
+- **At the decision point:** could existing metadata, status, a count, or a preview remove a blind click? Define its scope and certainty. A complete count can still mislead if its dates are inferred, categories overlap, or it measures jobs where the label implies unique records.
+- **At the handoff:** does a shortcut open the exact relevant item, section and state, or merely send the person to another screen to search again? Consolidate action ownership while retaining useful contextual entry points. Opening the destination must not silently start the operation. Preserve focus, selection, scroll and the route back.
+- **Across repeated work:** does the person repeatedly open containers to review their contents, or rebuild the same setup? Consider a task-oriented worklist, saved view, or bounded bulk action only when it removes a demonstrated or clearly explained repetition cost. Keep individual context, acknowledged changes and recovery available.
+- **Across surfaces:** do the same names, counts, colors and actions mean the same thing? Distinguish waiting from running, usable output from optional follow-up failure, and recoverable issues from ordinary unfinished choices. Share definitions and commands where appropriate; do not conceal meaningful differences behind one badge or total.
+
+Classify each opportunity as improved exposure of an existing capability, consolidation of existing paths, or new capability requiring supporting contracts. Propose the smallest coherent change that completes the task; richer information is useful only if it helps a decision or action. Do not turn this sweep into a feature quota or reintroduce the clutter an earlier pass removed. For paged/indexed products, summary and lookup promises must cover the intended dataset rather than only the currently loaded page.
+
+Resume the broader review of layout, content and integrity below; this sweep complements rather than replaces it.
+
 Investigate delayed useful content from large panels, duplicated framing, metadata, diagnostics, or empty regions. Look for hidden scope, unclear labels/defaults, and redundant constraints. Check for lost selection after filters, hydration, background updates, Back, or resize. Notice accidental actions where one control performs competing jobs.
 
 Judge content by the understanding or task it supports: explaining value, discovering a capability, deciding, completing work, or recovering. Evaluate taglines, helper text, secondary labels, and examples in context rather than treating a category as clutter. A tagline can explain an unfamiliar service; a repeated label can preserve context; two examples may teach different defaults or edge cases. Remove content that adds no useful meaning, while preserving accessible names, meaningful state, input requirements, and useful guidance. Fix confusing structure, naming, and interactions where possible, and retain the explanation people still need.

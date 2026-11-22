@@ -44,6 +44,8 @@ An ordinary reversible button needs less exposition than an async or destructive
 
 Measurements/limits need units and rationale. Separate targets from observations. Counts state exact/capped/ranked/partial/unknown semantics. Distinguish processing time, content time, date precision, and inferred provenance when relevant.
 
+For context or shortcut improvements, identify the decision the information supports, its source/scope/unit/uncertainty, the exact destination state and the return behavior. State whether this exposes an existing capability, consolidates paths, or needs new support. Count overlapping categories without implying a false unique total, and distinguish full-dataset results from loaded-page summaries. Acceptance should exercise the shortened task and its preserved capabilities, not merely the presence of a new badge or button.
+
 ## Per-packet contract
 
 Give each packet a stable ID, result-oriented title, phase, priority, prerequisites, and independently deliverable subpackets. Identify existing modules and mark proposed ones as new. Provide ordered tasks linked to relevant flow/data sections. Own required frontend/server/data work and compatibility. Map acceptance cases, meaningful checks, and definition of done. Include a tracker entry with notes/issues/evidence.

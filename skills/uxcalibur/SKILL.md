@@ -49,6 +49,8 @@ Assess how the product teaches people what it is and how to use it. Names, label
 
 Prioritize the transformation by user value, design coherence, frequency, dependencies, and risk. Group related changes into a design direction rather than an unrelated heuristic list. Use concrete cuts/refinements with rationale, affected surfaces, proposed behavior/design, supporting work, preservation needs, and observable checks. Give visual direction enough specificity to implement: hierarchy, type roles, spacing rhythm, layout, color roles, states, and platform conventions as appropriate.
 
+Look for useful capabilities and information that already exist but arrive too late or require repeated setup. Follow the next real task across surfaces; distinguish a better entry point from genuinely missing capability. Use the opportunity sweep in the process reference without assuming that every app needs more badges, dashboards, or bulk controls.
+
 A preview can clarify the target experience. Label sample content and proposed behavior. For substantial visual work, inspect representative rendered screens at relevant sizes; source and a passing build do not establish visual quality.
 
 ## Carry design through execution
