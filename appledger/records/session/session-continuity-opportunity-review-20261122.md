@@ -5,9 +5,9 @@ kind: session
 title: Add continuity and latent-usefulness checks to the reusable UX method
 record_status: active
 created_at: 2026-11-22T22:20:24Z
-updated_at: 2026-11-22T22:20:24Z
+updated_at: 2026-12-22T18:30:00Z
 recorded_by:
-  id: codex
+  id: cursor
   type: agent
 visibility: internal
 relations: []
@@ -18,10 +18,13 @@ data:
     - Added an opportunity sweep for decision context, precise handoffs, repeated work, and cross-surface semantics.
     - Added supporting specification guidance for information provenance, count scope, destination state, and task-based acceptance.
     - Validated the source skill and packed installer and refreshed the personal managed Codex skill with a backup.
-  left_off: Verified local method update at unchanged package version 0.1.10. No push, npm publication, deployment, or phase transition.
+    - Later Helm bumps moved the package, AppFacts, and SkillFacts through 0.1.11 to 0.1.12, and the site getfilepress pin to ^0.1.60.
+    - Pinned the site install commands from 0.1.9 to published 0.1.12 so the content check and ship build can pass.
+  left_off: Site install commands now match published npm 0.1.12. Local site check and build passed. Commit eec1488 is one commit ahead of origin/main. No push, site deployment, or phase transition. Live uxcalibur.dev/install still showed older 0.1.0 commands when checked.
   next_steps:
-    - Apply the expanded review method to future reviews and assess its usefulness in practice.
-    - Choose a new package version through the release workflow when publishing these changed skill contents.
+    - Retry site ship so the public install page can match the published 0.1.12 package.
+    - Push the pin commit when the owner authorizes a GitHub update.
+    - Keep site install pins aligned with root package.json on later Helm version bumps.
 ---
 
 Verification on 2026-11-22:
@@ -40,3 +43,11 @@ Read-only LocalHelm status identified the same root directory, root manifest/REA
 After committing the method update, the read-only Publish plan reported `skip / 0.1.10 / nothing to publish` because the manifest version still matches npm; authentication remained unavailable. The verified packed bytes contain this update and the registry version has not been changed. That quiet plan is not evidence that npm includes the updated method.
 
 The application review is saved in its own repository. Runtime and site code here were unchanged, so their rendered fixture suites were not rerun. The earlier site/deployment notes in `session-positioning-20261028` remain historical context, not work undertaken by this session.
+
+## 2026-12-22 ship pin
+
+Ship failed with `codex: install command must match the public release version`. `site/scripts/check-content.mjs` requires `site/pages/install.md` to pin `npx uxcalibur@${package.json version}`. Root `package.json` and npm `latest` were 0.1.12; the install page still used 0.1.9. Helm version bumps had updated `package.json`, `APP_FACTS.md`, and `skills/uxcalibur/SKILL_FACTS.md` without those site commands.
+
+`site/pages/install.md` now pins all eight public install commands to 0.1.12. `pnpm --dir site check` and `pnpm --dir site build` passed. A local preview of `/install` showed the Codex, Claude Code, Cursor, and Grok commands at 0.1.12. The pin is commit `eec1488`. No push or Pages deployment was performed.
+
+`pnpm --dir site qa` still fails on the homepage with two `h1` elements. That check is outside the ship build path and was not changed in this pin.

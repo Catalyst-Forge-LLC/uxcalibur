@@ -1,6 +1,6 @@
 # UXcalibur project context
 
-Latest method maintenance, 2026-11-22: the skill now includes an opportunity sweep for useful decision context, exact destinations/return paths, repeated work, and cross-surface semantics. Source and the managed personal Codex installation are verified identical; package version remains 0.1.10 and changed contents are unpublished. See `appledger/records/session/session-continuity-opportunity-review-20261122.md` for validation and release-target details. No phase transition or site/runtime change was made. Earlier version/release notes below are historical.
+Latest ship preparation, 2026-12-22: root `package.json` and npm `latest` are 0.1.12. Site install commands in `site/pages/install.md` now pin that same version so `site/scripts/check-content.mjs` and the ship build can pass. Local site check and build passed; commit `eec1488` is ahead of origin. No push or Pages deployment was made. Live `uxcalibur.dev/install` still showed older 0.1.0 commands when checked. See `appledger/records/session/session-continuity-opportunity-review-20261122.md`. Earlier version/release notes below are historical.
 
 The FilePress site is `site/`. FilePress lists it as uxcalibur. Cloudflare Pages project `uxcalibur-dev` and branch `main` stay the deploy target. `site/scripts/check-content.mjs` must require the same exact `getfilepress` version as `site/package.json`.
 
