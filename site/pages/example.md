@@ -4,7 +4,7 @@ description: An actual focused UXcalibur pass on a synthetic review inbox, with 
 order: 2
 ---
 
-<p class="doc-kicker">Worked example / synthetic review inbox / 2026-10-05</p>
+<p class="kicker">A synthetic review inbox, 5 October 2026</p>
 
 <p class="lead">Search for a note, read its handoff, and return to the same results to continue reviewing. Finding and reading already worked. Returning broke the continuation.</p>
 

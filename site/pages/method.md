@@ -4,8 +4,6 @@ description: How UXcalibur guides a coding agent from app assessment to coherent
 order: 4
 ---
 
-<p class="doc-kicker">The method / shape, refine, hone</p>
-
 <p class="lead">Understand the app as it is. Design the experience it could become. Carry that design through to the details people actually use.</p>
 
 UXcalibur gives your coding agent a reusable method for expert UX work. It combines product understanding, design judgment, source and interface inspection, and implementation guidance. Read the [skill source](https://github.com/Catalyst-Forge-LLC/uxcalibur/blob/main/skills/uxcalibur/SKILL.md) and [full process](https://github.com/Catalyst-Forge-LLC/uxcalibur/blob/main/skills/uxcalibur/references/process.md).

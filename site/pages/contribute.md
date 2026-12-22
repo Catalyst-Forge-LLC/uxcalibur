@@ -4,8 +4,6 @@ description: Contribute reproducible reports, method changes, or verification im
 order: 5
 ---
 
-<p class="doc-kicker">Open source / MIT / Catalyst Forge</p>
-
 <p class="lead">Help coding agents deliver stronger design judgment and execution. Bring a real design opportunity, a concrete proposed experience, and evidence of what changed.</p>
 
 [UXcalibur on GitHub](https://github.com/Catalyst-Forge-LLC/uxcalibur) is the method source. The public npm package, [`uxcalibur`](https://www.npmjs.com/package/uxcalibur), installs the skill and references for supported coding-agent hosts. UXcalibur is licensed under [MIT](https://github.com/Catalyst-Forge-LLC/uxcalibur/blob/main/LICENSE).

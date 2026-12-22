@@ -4,8 +4,6 @@ description: Turn UX design direction into an executable specification, from pro
 order: 3
 ---
 
-<p class="doc-kicker">The design-to-build handoff</p>
-
 <p class="lead">An exceptional experience needs a coherent design and thoughtful execution. A detailed upgrade specification connects the two.</p>
 
 Ask for a detailed specification when you want implementation-ready design and behavior. It can cover a whole-app transformation, a focused refinement, or a precision polish pass. See the [full specification contract](https://github.com/Catalyst-Forge-LLC/uxcalibur/blob/main/skills/uxcalibur/references/spec-contract.md).

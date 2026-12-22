@@ -10,8 +10,9 @@ export default defineFilepressConfig({
   tagline: "Draw out your app’s potential.",
   lede: "UX design skill for your coding agent",
   homePage: 'home',
-  logo: '/blade.svg',
-  ogImage: '/social.png',
+  logo: null,
+  ogImage: '/og.png',
+  ogCard: 'large',
   nav: [
     { label: 'Install & use', href: '/install' },
     { label: 'Example', href: '/example' },
