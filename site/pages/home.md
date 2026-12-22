@@ -18,7 +18,7 @@ header: false
 <label class="picker">Screen <select data-pick="case"><option value="clinic">A clinic visit</option><option value="club">A plant sale</option><option value="project">A project tracker</option></select></label>
 <div class="screen">
 <div class="app" data-show="case=clinic">
-<p class="name"><span>Visit: </span>Dr. Osei</p>
+<p class="name"><span>Visit: </span>Dr. Smith</p>
 <p class="state"><span>Status: </span>Confirmed</p>
 <p class="next"><span>Next step: </span>Fill in your form</p>
 <p class="when">Friday at 9:40</p>
