@@ -3,12 +3,38 @@
   "version": "0.1.13",
   "description": "Expert UX review, design direction, and implementation guidance for your coding agent",
   "homepage": "https://uxcalibur.dev",
-  "repository": { "type": "git", "url": "git+https://github.com/Catalyst-Forge-LLC/uxcalibur.git" },
-  "bugs": { "url": "https://github.com/Catalyst-Forge-LLC/uxcalibur/issues" },
-  "keywords": ["agent-skills", "skills", "codex", "claude-code", "cursor", "grok", "xai", "ux", "design", "accessibility"],
-  "bin": { "uxcalibur": "dist/bin/uxcalibur.js" },
-  "files": ["dist/bin/", "dist/lib/", "dist/skill/", "README.md", "LICENSE"],
-  "publishConfig": { "access": "public" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Catalyst-Forge-LLC/uxcalibur.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Catalyst-Forge-LLC/uxcalibur/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "codex",
+    "claude-code",
+    "cursor",
+    "grok",
+    "xai",
+    "ux",
+    "design",
+    "accessibility"
+  ],
+  "bin": {
+    "uxcalibur": "dist/bin/uxcalibur.js"
+  },
+  "files": [
+    "dist/bin/",
+    "dist/lib/",
+    "dist/skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -34,7 +60,7 @@
   "packageManager": "pnpm@10.30.1",
   "devDependencies": {
     "@playwright/test": "1.63.0",
-    "@types/node": "^24.19.1",
+    "@types/node": "^24.19.5",
     "typescript": "6.0.3",
     "vite": "8.3.2",
     "wrangler": "4.147.0",
