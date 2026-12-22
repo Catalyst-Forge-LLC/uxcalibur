@@ -47,7 +47,10 @@ for (const slug of pages) {
   for (const link of localReferences(markdown)) assert.ok(existsSync(sourceTarget(link)), `${slug}: missing ${link}`);
 }
 const install = readFileSync(resolve(root, 'pages/install.md'), 'utf8');
-for (const agent of ['codex', 'claude', 'cursor', 'grok']) assert.ok(install.includes(`npx uxcalibur@${release.version} install --agent ${agent}`), `${agent}: install command must match the public release version`);
+for (const agent of ['codex', 'claude', 'cursor', 'grok']) {
+  const expected = `npx uxcalibur@${release.version} install --agent ${agent}`;
+  assert.ok(install.includes(expected), `${agent}: install command must match the public release version ${release.version}. Expected ${expected} in site/pages/install.md.`);
+}
 for (const path of ['~/.agents/skills/uxcalibur', '~/.claude/skills/uxcalibur', '~/.cursor/skills/uxcalibur']) assert.ok(install.includes(path));
 const example = readFileSync(resolve(root, 'pages/example.md'), 'utf8');
 assert.ok(example.includes('Not started') && example.includes('Verified'), 'Keep proposed and verified cuts separate.');
