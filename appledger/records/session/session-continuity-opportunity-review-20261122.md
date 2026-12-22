@@ -5,7 +5,7 @@ kind: session
 title: Add continuity and latent-usefulness checks to the reusable UX method
 record_status: active
 created_at: 2026-11-22T22:20:24Z
-updated_at: 2026-12-22T18:46:00Z
+updated_at: 2026-12-22T18:47:00Z
 recorded_by:
   id: cursor
   type: agent
@@ -21,7 +21,7 @@ data:
     - Later Helm bumps moved the package, AppFacts, and SkillFacts through 0.1.11 to 0.1.12, and the site getfilepress pin to ^0.1.60.
     - Pinned the site install commands from 0.1.9 to published 0.1.12 so the content check and ship build can pass.
     - After Helm bumped the package to 0.1.13, pinned the site install commands again and made the content-check error name the expected version.
-  left_off: Site install commands now match published npm 0.1.13. Local site check and build passed. No push, site deployment, or phase transition in this pin.
+  left_off: Site install commands match published npm 0.1.13. Local site check, build, and /install preview passed. Commit a5df25b is one commit ahead of origin/main. No push, site deployment, or phase transition.
   next_steps:
     - Retry site ship so the public install page can match the published 0.1.13 package.
     - Push the pin commit when the owner authorizes a GitHub update.
@@ -53,4 +53,4 @@ Ship failed with `codex: install command must match the public release version`.
 
 `pnpm --dir site qa` still fails on the homepage with two `h1` elements. That check is outside the ship build path and was not changed in this pin.
 
-Later the same day, Helm bumped the package to 0.1.13 (`2db64fb`) and npm `latest` became 0.1.13. The install page still pinned 0.1.12, so ship failed again with the same assertion. The eight site commands now pin 0.1.13. The content check names the expected version in its error. Local site check, build, and `/install` preview passed. No push or Pages deployment was performed for this second pin.
+Later the same day, Helm bumped the package to 0.1.13 (`2db64fb`) and npm `latest` became 0.1.13. The install page still pinned 0.1.12, so ship failed again with the same assertion. The eight site commands now pin 0.1.13. The content check names the expected version in its error. Local site check, build, and `/install` preview passed. The pin, clearer check error, and this session update are commit `a5df25b`. No push or Pages deployment was performed for this second pin.
