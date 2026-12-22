@@ -1,6 +1,6 @@
 # UXcalibur project context
 
-Latest ship preparation, 2026-12-22: root `package.json` and npm `latest` are 0.1.13. Site install commands in `site/pages/install.md` now pin that same version so `site/scripts/check-content.mjs` and the ship build can pass. Helm bumps update `package.json` and the xFacts labels; they do not update those site pins. Local site check and build passed. No push or Pages deployment was made in this pin. See `appledger/records/session/session-continuity-opportunity-review-20261122.md`. Earlier version/release notes below are historical.
+Latest ship preparation, 2026-12-22: root `package.json` and npm `latest` are 0.1.13. Site install commands in `site/pages/install.md` use `uxcalibur@latest`, and `site/scripts/check-content.mjs` no longer compares them with the package version, so a Helm version bump does not fail the ship. Local site check and build passed. No push or Pages deployment was made in this pin. See `appledger/records/session/session-continuity-opportunity-review-20261122.md`. Earlier version/release notes below are historical.
 
 The FilePress site is `site/`. FilePress lists it as uxcalibur. Cloudflare Pages project `uxcalibur-dev` and branch `main` stay the deploy target. `site/scripts/check-content.mjs` must require the same exact `getfilepress` version as `site/package.json`.
 

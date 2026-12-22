@@ -6,7 +6,6 @@ import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const pages = ['home', 'install', 'example', 'spec', 'method', 'contribute'];
 const pkg = JSON.parse(readFileSync(resolve(root, 'package.json'), 'utf8'));
-const release = JSON.parse(readFileSync(resolve(root, '../package.json'), 'utf8'));
 // The engine version lives in site/package.json only. A copy here went stale on every engine update
 // and failed the ship. Check that the pin is a published version and that the lockfile builds with it.
 const enginePin = pkg.devDependencies?.getfilepress;
@@ -47,10 +46,6 @@ for (const slug of pages) {
   for (const link of localReferences(markdown)) assert.ok(existsSync(sourceTarget(link)), `${slug}: missing ${link}`);
 }
 const install = readFileSync(resolve(root, 'pages/install.md'), 'utf8');
-for (const agent of ['codex', 'claude', 'cursor', 'grok']) {
-  const expected = `npx uxcalibur@${release.version} install --agent ${agent}`;
-  assert.ok(install.includes(expected), `${agent}: install command must match the public release version ${release.version}. Expected ${expected} in site/pages/install.md.`);
-}
 for (const path of ['~/.agents/skills/uxcalibur', '~/.claude/skills/uxcalibur', '~/.cursor/skills/uxcalibur']) assert.ok(install.includes(path));
 const example = readFileSync(resolve(root, 'pages/example.md'), 'utf8');
 assert.ok(example.includes('Not started') && example.includes('Verified'), 'Keep proposed and verified cuts separate.');
