@@ -5,7 +5,7 @@ order: 0
 header: false
 ---
 
-<section class="stage" data-demo="case=clinic" data-cut="3" aria-label="UXcalibur overview">
+<section class="stage" data-demo="case=clinic" data-cut="3" data-free aria-label="UXcalibur overview">
 <div class="copy">
 <h1>Turn rough apps into exceptional experiences.</h1>
 <p class="lede">Give your coding agent an expert UX method to assess an app, design a coherent upgrade, and carry that design through implementation. Work across structure, navigation, interaction, visual design, and accessibility, from a whole-app transformation to a focused polish pass.</p>
@@ -13,7 +13,7 @@ header: false
 <p class="note">The skill works through your existing agent. Ask for an assessment, a design handoff, or implementation at the scope you choose.</p>
 </div>
 <div class="draw">
-<div class="blade" aria-hidden="true"><img class="sword" src="/art/sword.webp" alt="" width="610" height="1280"><img class="stone" src="/art/stone.webp" alt="" width="610" height="1280"></div>
+<div class="blade" aria-hidden="true"><img class="stone" src="/art/stone.webp" alt="" width="610" height="1280"><div class="slot"><div class="sword"><img src="/art/sword.webp" alt="" width="610" height="1280"><span class="shine"></span></div></div><span class="spark"></span></div>
 <div class="side">
 <label class="picker">Screen <select data-pick="case"><option value="clinic">A clinic visit</option><option value="club">A plant sale</option><option value="project">A project tracker</option></select></label>
 <div class="screen">
@@ -39,13 +39,18 @@ header: false
 <p class="hint">Opens the draft at your last comment.</p>
 </div>
 </div>
-<div class="cut" aria-live="polite">
-<p data-cut-text="0" hidden><b>As it is.</b> Four lines, all the same weight. You have to hunt for what to do.</p>
-<p data-cut-text="1" hidden><b>Shape.</b> The name, the status, and the action each get their own place.</p>
-<p data-cut-text="2" hidden><b>Refine.</b> Type, color, and space show what matters first.</p>
-<p data-cut-text="3"><b>Hone.</b> The last details: what the button leads to, and a focus ring you can see.</p>
+<div class="stages" role="group" aria-label="Stage">
+<button type="button" data-stage="1" aria-pressed="false">Shape</button>
+<button type="button" data-stage="2" aria-pressed="false">Refine</button>
+<button type="button" data-stage="3" aria-pressed="true">Hone</button>
 </div>
-<label class="pull">Drag to draw the sword<input type="range" min="0" max="3" step="0.01" value="3"></label>
+<label class="pull"><input type="range" min="0" max="3" step="0.01" value="3">Drag to draw the sword</label>
+<div class="cut" aria-live="polite">
+<p data-cut-text="0" hidden>As it is: four lines, all the same weight. You have to hunt for what to do.</p>
+<p data-cut-text="1" hidden>The name, the status, and the action each get their own place.</p>
+<p data-cut-text="2" hidden>Type, color, and space show what matters first.</p>
+<p data-cut-text="3">The last details: what the button leads to, and a focus ring you can see.</p>
+</div>
 </div>
 </div>
 </section>
